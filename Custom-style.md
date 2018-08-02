@@ -12,7 +12,7 @@
 > The core file should not be modified as it contains only structural rules
 
 ```sass
-// 'lightbox-novembre/src/assets/sass/config'
+// lightbox-novembre/src/assets/sass/config
 
 $lightbox-bgcolor : rgba(20, 20, 20, 0.925);
 $lightbox-font : Arial, sans-serif;
