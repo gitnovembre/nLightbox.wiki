@@ -28,7 +28,7 @@ There is two way to let the lightbox recognize an element
 ```
 
 #### 2. Or with JavaScript
-> You can fetch your data or directly input it to the lightbox object. Note that in this case, you can specify a `target` element which will have a click listener to trigger it. 
+> You can fetch your data or directly input it to the lightbox object. Note that in this case, you can specify a `target` element which will have a click listener attached to it. 
 
 ```javascript
 const myJson = `[
