@@ -5,6 +5,10 @@
 ```javascript
 import Lightbox from 'lightbox-novembre';
 
+// style
+import 'lightbox-novembre/src/assets/sass/core';
+import 'lightbox-novembre/src/assets/sass/default-theme'; // default theme that can be customized
+
 const myLightboxConfig = { 
     uid: 'lightbox-1',
     enableNavUI: false,
