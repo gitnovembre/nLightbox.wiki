@@ -5,6 +5,7 @@
 | :--- | :---: | :---: | :--- |
 | group | `string` | - | Lightbox UID |
 | type | `number` | - | Element type should be either `image`, `video`, `youtube`, `map` or any registered custom type |
+| * target | `string` | - | Trigger |
 
 
 ### Image - `image`
