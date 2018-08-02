@@ -70,7 +70,7 @@ lightbox.on('open', () => {
 
 ```javascript
 if (lightbox.keyExists('test')) { 
-    ...
+    console.info('KEY EXISTS');
 }
 ```
 
