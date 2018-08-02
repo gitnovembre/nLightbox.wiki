@@ -4,9 +4,7 @@
 
 ```javascript
 import Lightbox from 'lightbox-novembre';
-
-// style
-import 'lightbox-novembre/src/assets/sass/lightbox';
+import 'lightbox-novembre/src/assets/sass/lightbox'; // style
 
 const myLightboxConfig = { 
     uid: 'lightbox-1',
